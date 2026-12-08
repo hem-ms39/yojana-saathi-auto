@@ -4,7 +4,7 @@ import { AuthProvider } from "../contexts/auth-context";
 import { NavBar } from "../components/nav-bar";
 
 export const metadata: Metadata = {
-  title: "Yojana Saathi — Find every government scheme you deserve",
+  title: "Yojana Saathi -- Find every government scheme you deserve",
   description:
     "AI-powered multi-agent system that discovers government schemes you qualify for, in your language.",
 };
