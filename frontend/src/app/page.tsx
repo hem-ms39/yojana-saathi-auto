@@ -7,9 +7,9 @@ import { VoiceButton } from "../components/voice-button";
 import type { Language } from "../types";
 
 const PLACEHOLDERS: Record<Language, string> = {
-  en: 'e.g. "I am a 22-year-old woman from Bangalore wanting to start a tailoring business"',
-  hi: 'उदा. "मैं 22 साल की हूं, बैंगलोर से, सिलाई का व्यवसाय शुरू करना चाहती हूं"',
-  kn: 'ಉದಾ. "ನಾನು 22 ವರ್ಷದ ಮಹಿಳೆ, ಬೆಂಗಳೂರಿನಿಂದ, ಹೊಲಿಗೆ ವ್ಯವಹಾರ ಪ್ರಾರಂಭಿಸಲು ಬಯಸುತ್ತೇನೆ"',
+  en: 'Describe your age, location, and goal — e.g. "22-year-old woman in Bengaluru starting a tailoring business"',
+  hi: 'अपनी उम्र, स्थान और उद्देश्य लिखें — उदा. "बेंगलुरु की 22 वर्षीय महिला, सिलाई का व्यवसाय शुरू करना चाहती है"',
+  kn: 'ನಿಮ್ಮ ವಯಸ್ಸು, ಸ್ಥಳ ಮತ್ತು ಗುರಿಯನ್ನು ವಿವರಿಸಿ — ಉದಾ. "ಬೆಂಗಳೂರಿನ 22 ವರ್ಷದ ಮಹಿಳೆ, ಹೊಲಿಗೆ ವ್ಯವಹಾರ ಪ್ರಾರಂಭಿಸಲು"',
 };
 
 const QUICK_QUERIES = [
