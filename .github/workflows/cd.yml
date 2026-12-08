@@ -101,7 +101,7 @@ jobs:
             echo "| Service | Image |"
             echo "|---|---|"
             for s in backend ocr frontend; do echo "| $s | \`${IMAGE_BASE}-$s:${TAG}\` |"; done
-            [ -z "$RENDER_BACKEND_HOOK" ] && echo "> Render hook not configured — images published only."
+            if [ -z "$RENDER_BACKEND_HOOK" ]; then echo "> Render hook not configured — images published only."; fi
           } >> "$GITHUB_STEP_SUMMARY"
 
   smoke-test:
