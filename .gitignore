@@ -32,3 +32,6 @@ backend/static/screenshots/*.png
 Thumbs.db
 .vscode/
 .idea/
+
+# ML model validation output (uploaded as a CI artifact)
+model-validation-report.json

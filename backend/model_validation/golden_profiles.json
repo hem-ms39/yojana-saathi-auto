@@ -1,0 +1,110 @@
+[
+  {
+    "id": "en-woman-tailoring-karnataka",
+    "lang": "en",
+    "message": "I am a 22 year old woman from Bengaluru, Karnataka and I want to start a tailoring business",
+    "expected": {"age": 22, "gender": "female", "state": "Karnataka", "business_intent": "business"}
+  },
+  {
+    "id": "en-farmer-maharashtra",
+    "lang": "en",
+    "message": "I'm a 45 year old farmer from Maharashtra with 2 acres of land, annual income 80000",
+    "expected": {"age": 45, "state": "Maharashtra", "occupation": "farmer", "income_annual": 80000}
+  },
+  {
+    "id": "en-sc-student-karnataka",
+    "lang": "en",
+    "message": "SC student from rural Karnataka looking for engineering scholarships, family income 2 lakh",
+    "expected": {"caste_category": "SC", "occupation": "student", "state": "Karnataka", "income_annual": 200000}
+  },
+  {
+    "id": "en-unemployed-youth-bihar",
+    "lang": "en",
+    "message": "Unemployed youth from Bihar, 24 years old, want to learn a skill and get a job",
+    "expected": {"age": 24, "state": "Bihar", "occupation": "unemployed"}
+  },
+  {
+    "id": "en-woman-entrepreneur-up",
+    "lang": "en",
+    "message": "Muslim woman entrepreneur from Uttar Pradesh with an existing garment business",
+    "expected": {"gender": "female", "state": "Uttar Pradesh", "occupation": "entrepreneur", "business_intent": "business"}
+  },
+  {
+    "id": "en-street-vendor-tamil-nadu",
+    "lang": "en",
+    "message": "I am a 30 year old man from Tamil Nadu working as a street vendor, I earn 1.5 lakh per year",
+    "expected": {"age": 30, "gender": "male", "state": "Tamil Nadu", "occupation": "vendor", "income_annual": 150000}
+  },
+  {
+    "id": "en-retired-senior-kerala",
+    "lang": "en",
+    "message": "Retired 67 year old from Kerala looking for pension and health insurance",
+    "expected": {"age": 67, "state": "Kerala", "occupation": "retired"}
+  },
+  {
+    "id": "en-obc-girl-student-delhi",
+    "lang": "en",
+    "message": "My age is 19, I am a girl studying in college in Delhi, OBC category",
+    "expected": {"age": 19, "gender": "female", "state": "Delhi", "occupation": "student", "caste_category": "OBC"}
+  },
+  {
+    "id": "en-weaver-varanasi",
+    "lang": "en",
+    "message": "I'm 35, a weaver from Varanasi, income 60000 a year",
+    "expected": {"age": 35, "state": "Uttar Pradesh", "occupation": "weaver", "income_annual": 60000}
+  },
+  {
+    "id": "en-woman-shop-jaipur",
+    "lang": "en",
+    "message": "Woman from Jaipur, 40 years old, running a small shop, want a loan to expand my business",
+    "expected": {"age": 40, "gender": "female", "state": "Rajasthan", "occupation": "shop owner", "business_intent": "business"}
+  },
+  {
+    "id": "en-obc-woman-startup-telangana",
+    "lang": "en",
+    "message": "I am a 26 year old woman from Hyderabad, Telangana, OBC, want to start a food processing startup",
+    "expected": {"age": 26, "gender": "female", "state": "Telangana", "caste_category": "OBC", "business_intent": "business"}
+  },
+  {
+    "id": "hi-woman-tailoring-bihar",
+    "lang": "hi",
+    "message": "मैं 28 साल की महिला हूँ, बिहार से हूँ और सिलाई का व्यवसाय शुरू करना चाहती हूँ",
+    "expected": {"age": 28, "gender": "female", "state": "Bihar", "business_intent": "business"}
+  },
+  {
+    "id": "hi-farmer-up",
+    "lang": "hi",
+    "message": "मैं उत्तर प्रदेश का किसान हूँ, मेरी उम्र 50 साल है और सालाना आय 60000 है",
+    "expected": {"age": 50, "state": "Uttar Pradesh", "occupation": "farmer", "income_annual": 60000}
+  },
+  {
+    "id": "hi-unemployed-youth-rajasthan",
+    "lang": "hi",
+    "message": "मैं राजस्थान का 21 साल का बेरोजगार युवक हूँ, नौकरी के लिए कौशल सीखना चाहता हूँ",
+    "expected": {"age": 21, "gender": "male", "state": "Rajasthan", "occupation": "unemployed"}
+  },
+  {
+    "id": "hi-sc-girl-student-mp",
+    "lang": "hi",
+    "message": "मैं मध्य प्रदेश की छात्रा हूँ, अनुसूचित जाति से, परिवार की आय 1.5 लाख है",
+    "expected": {"gender": "female", "state": "Madhya Pradesh", "occupation": "student", "caste_category": "SC", "income_annual": 150000}
+  },
+  {
+    "id": "hi-laborer-gujarat",
+    "lang": "hi",
+    "message": "मैं 60 वर्ष का मजदूर हूँ, गुजरात से",
+    "expected": {"age": 60, "state": "Gujarat", "occupation": "laborer"}
+  },
+  {
+    "id": "hi-shopkeeper-delhi",
+    "lang": "hi",
+    "message": "मैं दिल्ली में दुकानदार हूँ और अपना व्यवसाय बढ़ाना चाहता हूँ",
+    "expected": {"state": "Delhi", "occupation": "shop owner", "business_intent": "business"}
+  },
+  {
+    "id": "kn-woman-farmer-karnataka",
+    "lang": "kn",
+    "message": "ನಾನು ಕರ್ನಾಟಕದ 32 ವರ್ಷದ ರೈತ ಮಹಿಳೆ",
+    "expected": {"age": 32, "gender": "female", "state": "Karnataka", "occupation": "farmer"}
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "extractor_field_accuracy": 0.75,
+  "extractor_age_accuracy": 0.85,
+  "extractor_state_accuracy": 0.90,
+  "eligibility_top3_hit_rate": 0.80,
+  "eligibility_precision_at_3": 0.65
+}

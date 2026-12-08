@@ -1,0 +1,57 @@
+[
+  {
+    "id": "farmer",
+    "profile": {"age": 45, "gender": "male", "state": "Maharashtra", "occupation": "farmer", "income_annual": 80000},
+    "relevant_categories": ["agriculture", "farmer"]
+  },
+  {
+    "id": "sc-college-student",
+    "profile": {"age": 20, "gender": "female", "state": "Karnataka", "occupation": "student", "caste_category": "SC", "income_annual": 200000},
+    "relevant_categories": ["scholarship", "education"]
+  },
+  {
+    "id": "woman-entrepreneur",
+    "profile": {"age": 30, "gender": "female", "state": "Karnataka", "occupation": "entrepreneur", "business_intent": "business"},
+    "relevant_categories": ["entrepreneurship", "business_loan", "msme", "startup"]
+  },
+  {
+    "id": "street-vendor",
+    "profile": {"age": 35, "gender": "male", "state": "Tamil Nadu", "occupation": "vendor", "income_annual": 120000, "business_intent": "business"},
+    "relevant_categories": ["entrepreneurship", "business_loan", "urban_poor", "msme"]
+  },
+  {
+    "id": "senior-citizen",
+    "profile": {"age": 68, "gender": "male", "state": "Kerala", "occupation": "retired", "income_annual": 90000},
+    "relevant_categories": ["social_security", "healthcare", "insurance"]
+  },
+  {
+    "id": "unemployed-youth",
+    "profile": {"age": 22, "gender": "male", "state": "Bihar", "occupation": "unemployed", "income_annual": 50000},
+    "relevant_categories": ["skill_development", "employment"]
+  },
+  {
+    "id": "sc-youth-business",
+    "profile": {"age": 27, "gender": "male", "state": "Uttar Pradesh", "caste_category": "SC", "business_intent": "business"},
+    "relevant_categories": ["entrepreneurship", "business_loan", "sc_st", "msme"]
+  },
+  {
+    "id": "low-income-woman-laborer",
+    "profile": {"age": 33, "gender": "female", "state": "Rajasthan", "occupation": "laborer", "income_annual": 60000},
+    "relevant_categories": ["social_security", "healthcare", "housing", "skill_development"]
+  },
+  {
+    "id": "minority-girl-student",
+    "profile": {"age": 17, "gender": "female", "state": "Uttar Pradesh", "occupation": "student", "minority": true, "income_annual": 150000},
+    "relevant_categories": ["scholarship", "education"]
+  },
+  {
+    "id": "obc-student",
+    "profile": {"age": 21, "gender": "male", "state": "Madhya Pradesh", "occupation": "student", "caste_category": "OBC", "income_annual": 180000},
+    "relevant_categories": ["scholarship", "education"]
+  },
+  {
+    "id": "school-student-16",
+    "profile": {"age": 16, "gender": "male", "state": "Gujarat", "occupation": "student", "income_annual": 100000},
+    "relevant_categories": ["scholarship", "education", "skill_development"]
+  }
+]

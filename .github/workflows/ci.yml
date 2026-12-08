@@ -7,7 +7,7 @@ on:
   push:
     branches: ["**"]
   pull_request:
-    branches: [main]
+    branches: [main, dev]
   workflow_dispatch:
 
 concurrency:
@@ -44,6 +44,60 @@ jobs:
         with:
           name: backend-test-report
           path: backend/pytest-report.xml
+
+  # ── ML model validation ──────────────────────────────────────────────────
+  # Golden-data checks for the profile extractor and eligibility ranking
+  # (backend/model_validation/). Fails when a metric drops below thresholds.json
+  # or when "yes" eligibility is given outside a scheme's age limits.
+  model-validation:
+    name: ML model validation
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements*.txt
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Run model validation
+        run: pytest model_validation -v -s
+      - name: Metrics vs thresholds summary
+        if: always()
+        run: |
+          python - <<'EOF'
+          import json, os
+          from pathlib import Path
+
+          out = open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8")
+          report_path = Path("model-validation-report.json")
+          if not report_path.exists():
+              out.write("## ML model validation\n\nNo report was produced (the suite failed before evaluating).\n")
+              raise SystemExit(0)
+          r = json.loads(report_path.read_text(encoding="utf-8"))
+          out.write("## ML model validation\n\n| Metric | Value | Threshold | Result |\n|---|---|---|---|\n")
+          for name, value in r["metrics"].items():
+              threshold = r["thresholds"][name]
+              mark = "✅ pass" if value >= threshold else "❌ fail"
+              out.write(f"| `{name}` | {value:.4f} | {threshold:.2f} | {mark} |\n")
+          violations = r["safety"]["age_violations"]
+          out.write(f"| `safety_age_violations` | {violations} | 0 | {'✅ pass' if violations == 0 else '❌ fail'} |\n")
+          misses = r["extractor"]["misses"]
+          out.write(f"\nExtractor misses: {len(misses)} · personas: {len(r['eligibility']['personas'])} · "
+                    f"schemes ranked: {r['eligibility']['schemes_ranked']}. Full details in the "
+                    "`model-validation-report` artifact.\n")
+          EOF
+      - name: Upload model validation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: model-validation-report
+          path: backend/model-validation-report.json
+          if-no-files-found: warn
 
   # ── Member 4 ─────────────────────────────────────────────────────────────
   ocr-service:
@@ -106,7 +160,7 @@ jobs:
   docker-smoke:
     name: Docker · build images + smoke test
     runs-on: ubuntu-latest
-    needs: [backend, ocr-service, frontend]
+    needs: [backend, model-validation, ocr-service, frontend]
     steps:
       - uses: actions/checkout@v4
       - uses: docker/setup-buildx-action@v3
