@@ -57,6 +57,9 @@ export default function LandingPage() {
 
       {/* Hero */}
       <div className="text-center space-y-3">
+        <p className="inline-block mb-4 px-4 py-1 rounded-full bg-green-100 text-green-800 text-sm font-semibold">
+  🚀 Auto-deployed via CI/CD pipeline
+        </p>
         <h1 className="text-4xl sm:text-5xl font-bold text-slate-900 leading-tight">
           Find every government rupee{" "}
           <span className="text-blue-600">you deserve</span>
